@@ -104,6 +104,7 @@ install.packages(c("ggplot2", "cowplot", "ggpubr", "viridis"))
 - [GraphPad Prism](https://www.graphpad.com) - Statistical analysis & graphing
 - [Origin](https://www.originlab.com) - Data analysis & graphing
 - [Tableau](https://www.tableau.com) - Business intelligence visualization
+- [Data Figure Studio](https://www.gofigure.online) - Free browser tool for assembling multi-panel journal figures from plots, images and PDF pages
 
 ## Diagram & Flowchart Tools
 
